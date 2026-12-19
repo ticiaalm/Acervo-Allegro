@@ -1,59 +1,77 @@
-# AcervoAllegro
+<div align="center">
+  <img src="public/logotipo.png" width="170" alt="Logotipo do Acervo Allegro">
+  <h1>Acervo Allegro</h1>
+  <p>Loja virtual de instrumentos musicais • Projeto acadêmico full stack</p>
+  <img alt="Angular 22" src="https://img.shields.io/badge/Angular-22-B52E51?style=flat-square">
+  <img alt="Bootstrap 5" src="https://img.shields.io/badge/Bootstrap-5-7952B3?style=flat-square">
+  <img alt="Java 21" src="https://img.shields.io/badge/Java-21-995126?style=flat-square">
+  <img alt="Spring Boot 4" src="https://img.shields.io/badge/Spring_Boot-4-397643?style=flat-square">
+  <img alt="PostgreSQL" src="https://img.shields.io/badge/PostgreSQL-336791?style=flat-square">
+</div>
 
-This project was generated using [Angular CLI](https://github.com/angular/angular-cli) version 22.1.5.
+No **Acervo Allegro**, o cliente pode pesquisar instrumentos pelo nome, comparar ofertas e montar uma cesta. Depois de entrar na conta, ele pode ajustar as quantidades e finalizar uma compra simulada. A loja registra o pedido sem processar pagamentos.
 
-## Development server
+## A vitrine:
 
-To start a local development server, run:
+A vitrine reúne os instrumentos com foto, preço original e valor promocional. Nesta compra de exemplo, o cliente escolhe um violão e uma guitarra.
 
-```bash
-ng serve
-```
+![Vitrine com violão acústico, guitarra elétrica e teclado musical](docs/vitrine.png)
 
-Once the server is running, open your browser and navigate to `http://localhost:4200/`. The application will automatically reload whenever you modify any of the source files.
+### Da escolha ao pedido:
 
-## Code scaffolding
+<details>
+<summary><strong>1. Detalhes do violão acústico</strong></summary>
 
-Angular CLI includes powerful code scaffolding tools. To generate a new component, run:
+A página mostra a descrição do instrumento e a redução de R$ 599,90 para R$ 549,90.
 
-```bash
-ng generate component component-name
-```
+![Detalhes do violão acústico](docs/detalhe.png)
 
-For a complete list of available schematics (such as `components`, `directives`, or `pipes`), run:
+</details>
 
-```bash
-ng generate --help
-```
+<details>
+<summary><strong>2. Cadastro de cliente</strong></summary>
 
-## Building
+O formulário solicita nome, e-mail, senha com confirmação, CPF e telefone.
 
-To build the project run:
+![Cadastro de cliente](docs/cadastro.png)
 
-```bash
-ng build
-```
+</details>
 
-This will compile your project and store the build artifacts in the `dist/` directory. By default, the production build optimizes your application for performance and speed.
+<details>
+<summary><strong>3. Acesso à conta</strong></summary>
 
-## Running unit tests
+O cliente pode entrar com e-mail e senha, recuperar o acesso ou iniciar um cadastro.
 
-To execute unit tests with the [Vitest](https://vitest.dev/) test runner, use the following command:
+![Acesso à conta](docs/login.png)
 
-```bash
-ng test
-```
+</details>
 
-## Running end-to-end tests
+<details>
+<summary><strong>4. Cesta de compras</strong></summary>
 
-For end-to-end (e2e) testing, run:
+O violão de R$ 549,90 e a guitarra de R$ 1.199,90 somam **R$ 1.749,80**. Antes de finalizar, o cliente pode alterar as quantidades ou remover itens.
 
-```bash
-ng e2e
-```
+![Cesta de compras](docs/cesta.png)
 
-Angular CLI does not come with an end-to-end testing framework by default. You can choose one that suits your needs.
+</details>
 
-## Additional Resources
+<details>
+<summary><strong>5. Confirmação do pedido</strong></summary>
 
-For more information on using the Angular CLI, including detailed command references, visit the [Angular CLI Overview and Command Reference](https://angular.dev/tools/cli) page.
+A confirmação do pedido **#5** mostra a data da compra e o mesmo total de **R$ 1.749,80** calculado na cesta.
+
+![Confirmação do pedido](docs/pedido.png)
+
+</details>
+
+## Por dentro da loja
+
+| Tecnologia | Papel no projeto |
+| --- | --- |
+| Angular e Bootstrap | Organizam a vitrine, os formulários e a cesta em uma interface responsiva. |
+| Java e Spring Boot | A API REST recebe as buscas, gerencia o acesso à conta e registra os pedidos. |
+| Spring Data JPA e PostgreSQL | Armazenam os dados de clientes, produtos, pedidos e seus respectivos itens. |
+
+##
+
+<sub>Desenvolvido por <a href="https://github.com/ticiaalm">Letícia Almeida Silva</a> e Micael Pereira Kutner | Projeto desenvolvido na disciplina de Programação Web do curso de Análise e Desenvolvimento de Sistemas da FATEC Ipiranga.</sub>
