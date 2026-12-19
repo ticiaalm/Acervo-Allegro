@@ -9,6 +9,7 @@
   <img alt="PostgreSQL" src="https://img.shields.io/badge/PostgreSQL-336791?style=flat-square">
 </div>
 
+## Como funciona:
 No **Acervo Allegro**, o cliente pode pesquisar instrumentos pelo nome, comparar ofertas e montar uma cesta. Depois de entrar na conta, ele pode ajustar as quantidades e finalizar uma compra simulada. A loja registra o pedido sem processar pagamentos.
 
 ## A vitrine:
