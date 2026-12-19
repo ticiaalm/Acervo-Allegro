@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="public/logotipo.png" width="170" alt="Logotipo do Acervo Allegro">
+  <img src="public/logotipo.png" width="250" alt="Logotipo do Acervo Allegro">
   <h1>Acervo Allegro</h1>
   <p>Loja virtual de instrumentos musicais • Projeto acadêmico full stack</p>
   <img alt="Angular 22" src="https://img.shields.io/badge/Angular-22-B52E51?style=flat-square">
